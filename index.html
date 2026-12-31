@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome to me in 2027 ❤️💍</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Georgia, serif;
+  color: white;
+  text-align: center;
+  background:
+    linear-gradient(rgba(0,0,0,.62),rgba(0,0,0,.72)),
+    url("abdou.jpg") center center / cover fixed;
+}
+
+.container {
+  padding: 35px 20px 70px;
+  max-width: 750px;
+  margin: auto;
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  font-size: 30px;
+  color: #ffd5e5;
+  text-shadow: 0 0 15px #ff6b9d;
+  margin-bottom: 12px;
+}
+
+.date {
+  font-size: 19px;
+  color: #ffe1ec;
+  margin-bottom: 25px;
+}
+
+.message {
+  font-size: 19px;
+  line-height: 2;
+  font-style: italic;
+  white-space: pre-line;
+  text-shadow: 1px 2px 5px black;
+}
+
+button {
+  background: #d94c7c;
+  color: white;
+  border: 1px solid white;
+  padding: 13px 27px;
+  border-radius: 30px;
+  font-size: 17px;
+  margin: 20px;
+}
+
+.heart {
+  position: fixed;
+  bottom: -40px;
+  animation: float 8s linear infinite;
+  color: #ff8eb5;
+  font-size: 24px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+@keyframes float {
+  0% { transform: translateY(0) rotate(0); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Welcome to me in 2027❤💍</h1>
+
+<div class="date">
+04.06.2025 ❤️ 01.01.2027
+</div>
+
+<button onclick="music()">🎵 Play our song ❤️</button>
+
+<audio id="song" src="song.mp3" loop></audio>
+
+<div class="message">
+Haaaaay ya omri nta abdou nbghiiiiik kter mn rohy nta haja mn9drch nwsfha nta omry w3ayniya w7yaty wkolch 3ndi rbi yhfdq liya nchlh ❤abdou hnny jamais syit nsm7 fik wla nkhlik just kont nt9l9 wntwsws wmn 7a9i ana titk klma bli m3ak ltalya wrani mkmla fiha fet 3achertk nta mnhws 3la hata whd mn wrak ya 3youny nta kolch 3ndy ❤ hnny nta ktafi nta 9lbi nta 3ch9y nta hnny wlidi papa rajli ktkouty nta kolch kolch❤😭 walftk welf mchi normal ana bla bik mn9dr ndir walo cbn ghl9t rasi bli m3ak nta wla mkch jamais nsm7 jamais ❤🫂abdou hnny 04.06.2025 hady la date bzeeeeeeeeef spécial 3ndi nchofha hiya wkolch wzid mn dak nhar l da nhar01.01.2027 yaaaa 7sraaaah wach jwzna wya7srah li fat mchi 9lil wni hnzid nkml m3ak lkolch konk rajel m3aya tl9ani mra fa7la m3ak mnich sghira abdou mniiiiiiich sghira cnn hbb nbghik wnmout 3lik ya ajmel aboudy fi dnya ❤🫂
+
+W 2027 nchlh ydkhol 3lina bsaha wlhna nchlh 🤲🏻nchlh ykoun 3am nta3 khir wrba7 3lina Wnchlh nchofo fih ghir lkhir ❤nchalah w rbi yhfdlkom tatafatihawamylhanachiwykhlihomtaj fo9 raskom❤ 🤲🏻 wrbi yfrjha nchalah 3la sidali khoya Wnchlh yrja3 kolch kima khir mn 9bl yaaaa rbi🤲🏻❤🥺
+
+نبغيك يلخداع❤🫂
+</div>
+
+</div>
+
+<script>
+function music() {
+  const song = document.getElementById("song");
+  if (song.paused) {
+    song.play();
+  } else {
+    song.pause();
+  }
+}
+
+for(let i=0; i<18; i++) {
+  let heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤";
+  heart.style.left = Math.random()*100 + "%";
+  heart.style.animationDelay = Math.random()*8 + "s";
+  heart.style.animationDuration = (6+Math.random()*6) + "s";
+  document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
